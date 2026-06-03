@@ -17,7 +17,7 @@ ImageButton.BorderSizePixel = 0
 ImageButton.Position = UDim2.new(0.10615778, 0, 0.16217947, 0)
 ImageButton.Size = UDim2.new(0, 40, 0, 40)
 ImageButton.Draggable = true
-ImageButton.Image = "http://www.roblox.com/asset/?id=15059956542"  -- 👈 đổi ID ảnh nút mở menu tại đây (ảnh roblox)
+ImageButton.Image = "http://www.roblox.com/asset/?id=15059956542  -- 👈 đổi ID ảnh nút mở menu tại đây (ảnh roblox)
 
 UICorner.CornerRadius = UDim.new(1, 10)
 UICorner.Parent = ImageButton
@@ -32,7 +32,7 @@ repeat wait() until game:IsLoaded()
 
 -- 🪟 Cửa sổ chính
 local Window = Fluent:CreateWindow({
-	Title = "Téo 🍎v2 update =}",         -- 👈 đổi thành tên script của bạn
+	Title = "khánh đẹp trai =}",         -- 👈 đổi thành tên script của bạn
 	SubTitle = "vip pro💎😍",              -- 👈 đổi mô tả phụ
 	TabWidth = 157,
 	Size = UDim2.fromOffset(450, 300),
@@ -55,7 +55,7 @@ local Tabs = {
 -- TAB 1: Các kênh tiktok
 ------------------------------------------------
 Tabs.Main0:AddButton({
-	Title = "tiktok bạn:)",              -- 👈 tên nút
+	Title = "trandieulinh:)",              -- 👈 tên nút
 	Description = "oách xà lách vô cùng",-- 👈 mô tả nút
 	Callback = function()
 		setclipboard("https://www.tiktok.com/@jannie3342?_t=ZS-90QsJQ5j0NO&_r=1")  -- 👈 link sao chép
@@ -83,12 +83,12 @@ Tabs.Main0:AddButton({
 ------------------------------------------------
 Tabs.Main1:AddButton({
 	Title = "speed hub🌱",                             -- 👈 tên nút hiển thị
-	Description = "script này ngon á đủ chức năng cả😃",-- 👈 mô tả
+	Description = "script của khánh mode",-- 👈 mô tả
 	Callback = function()
 		local Settings = {
 			JoinTeam = "Pirates";   -- 👈 team mặc định: Pirates hoặc Marines
 			Translator = true;      -- 👈 bật dịch sang tiếng Việt nếu có
 		}
-		loadstring(game:HttpGet("https://raw.githubusercontent.com/AhmadV99/Speed-Hub-X/main/Speed%20Hub%20X.lua", true))() -- 👈 link script tải
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/anhnhat2kar8-cell/Demo/refs/heads/main/scrippvp.txt"))()
 	end
 })
